@@ -1,0 +1,31 @@
+# 环境变量（含密钥，绝对不能提交）
+.env
+
+# 依赖目录
+node_modules/
+
+# 上传文件目录（可能包含简历等敏感个人信息）
+backend/uploads/
+
+# 候选人数据（包含个人身份信息）
+backend/candidates.json
+
+# 构建产物
+frontend/dist/
+
+# 日志
+*.log
+
+# 编辑器 / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# Codebuddy
+.codebuddy/

@@ -1,0 +1,16 @@
+{
+  "name": "hr-record-backend",
+  "version": "1.0.0",
+  "description": "文件上传后端服务",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.4.2",
+    "express": "^4.21.0",
+    "multer": "^1.4.5-lts.1"
+  }
+}
